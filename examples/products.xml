@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>Example Store</title>
+    <link>https://shop.example.com</link>
+    <description>Sample product feed</description>
+    <item>
+      <g:id>SKU-001</g:id>
+      <g:title>Nike Air Zoom Running Shoes</g:title>
+      <g:description>Lightweight running shoes for daily training.</g:description>
+      <g:product_type>Shoes &gt; Running</g:product_type>
+      <g:brand>Nike</g:brand>
+      <g:price>129.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+    </item>
+    <item>
+      <g:id>SKU-002</g:id>
+      <g:title>Cotton Socks 3-Pack</g:title>
+      <g:description>Breathable everyday socks.</g:description>
+      <g:product_type>Accessories &gt; Socks</g:product_type>
+      <g:brand>Basics</g:brand>
+      <g:price>9.50 USD</g:price>
+      <g:availability>in_stock</g:availability>
+    </item>
+    <item>
+      <g:id>SKU-003</g:id>
+      <g:title>Adidas Trail Jacket</g:title>
+      <g:description>Waterproof jacket for trail running.</g:description>
+      <g:product_type>Clothing &gt; Jackets</g:product_type>
+      <g:brand>Adidas</g:brand>
+      <g:price>74.00 USD</g:price>
+      <g:availability>out_of_stock</g:availability>
+    </item>
+    <item>
+      <g:id>SKU-004</g:id>
+      <g:title>Yoga Mat Pro</g:title>
+      <g:description>Non-slip mat, 6 mm.</g:description>
+      <g:product_type>Fitness &gt; Yoga</g:product_type>
+      <g:brand>Basics</g:brand>
+      <g:price>39.00 USD</g:price>
+      <g:sale_price>19.00 USD</g:sale_price>
+      <g:availability>in_stock</g:availability>
+    </item>
+    <item>
+      <g:id>SKU-005</g:id>
+      <g:title>Nike Kids Running Shoes</g:title>
+      <g:description>Running shoes for kids.</g:description>
+      <g:product_type>Shoes &gt; Kids</g:product_type>
+      <g:brand>Nike</g:brand>
+      <g:price>49.90 USD</g:price>
+      <g:availability>preorder</g:availability>
+    </item>
+  </channel>
+</rss>
