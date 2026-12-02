@@ -1,0 +1,22 @@
+{
+  "custom_label_0": {
+    "default": "other",
+    "rules": [
+      {"value": "shoes", "if": "product_type regex ^(shoes|взуття)"},
+      {"value": "apparel", "if": "product_type contains clothing"}
+    ]
+  },
+  "custom_label_1": {
+    "default": "mid",
+    "rules": [
+      {"value": "budget", "if": "price < 20"},
+      {"value": "premium", "if": "price >= 100"}
+    ]
+  },
+  "custom_label_4": {
+    "default": "",
+    "rules": [
+      {"value": "on_sale", "if": ["sale_price > 0", "availability equals in_stock"]}
+    ]
+  }
+}
