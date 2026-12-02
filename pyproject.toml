@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feed-labels"
+version = "0.1.0"
+description = "Assign Google Merchant Center custom labels to a product feed with simple rules and write a supplemental feed."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "deny32324" }]
+keywords = ["google-merchant-center", "shopping", "product-feed", "custom-label", "pmax"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/deny32324/feed-labels"
+
+[project.scripts]
+feed-labels = "feed_labels.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
